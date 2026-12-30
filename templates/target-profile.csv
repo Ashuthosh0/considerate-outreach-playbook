@@ -1,0 +1,11 @@
+rule_type,rule,where_to_look,score,valid_for_days,remarks
+remove,Already a customer or has an open deal,CRM,,,Apply before anything else
+remove,Has opted out,Suppression list,,,Match the domain as well as the address
+remove,Country rules not checked,Country table,,,When in doubt remove
+fit,Works in a trade we know,Their website,30,,Sample score
+fit,Employs 20 to 200,Their website or the company register,30,,No figure means no points
+fit,Runs at least two sites,Their contact page,20,,Sample score
+fit,Books customers in by phone,Their website,20,,Sample score
+timing,Advertising the role we help,Their careers page,40,90,Keep the date and link
+timing,Opened a site,Their news page,30,180,Keep the date and link
+timing,Appointed an operations lead,Their news page,30,180,Leave private details out
